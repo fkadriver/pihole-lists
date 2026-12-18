@@ -1,3 +1,2 @@
 # Exported from pihole01 by pihole-lists-sync. Do not edit: overwritten on the next change.
-amplitude.life360.com
 data.em.viking.com
