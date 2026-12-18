@@ -1,0 +1,5 @@
+# Personal Pi-hole allowlist (Scott, fkadriver)
+# Loaded by both Pi-holes (pihole01, vm02) as an allow-type list via
+# modules/pihole.nix in github.com/fkadriver/nixos.
+# One domain per line. Exact domains, or ABP style (||example.com^) to
+# include subdomains. Lines starting with # are comments.

@@ -1,0 +1,9 @@
+# Personal Pi-hole blocklist (Scott, fkadriver)
+# Loaded by both Pi-holes (pihole01, vm02) as a block-type list via
+# modules/pihole.nix in github.com/fkadriver/nixos.
+# One domain per line. Exact domains, or ABP style (||example.com^) to
+# include subdomains. Lines starting with # are comments.
+
+# Google sponsored-link click redirector. Hagezi Multi blocks the country
+# variants (ad.ar.doubleclick.net, ...) but not this one (2026-12-18).
+ad.doubleclick.net
