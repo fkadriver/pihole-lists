@@ -1,1 +1,2 @@
 # Exported from vm02 by pihole-lists-sync. Do not edit: overwritten on the next change.
+data.em.viking.com
