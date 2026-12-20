@@ -3,3 +3,8 @@
 # modules/pihole.nix in github.com/fkadriver/nixos.
 # One domain per line. Exact domains, or ABP style (||example.com^) to
 # include subdomains. Lines starting with # are comments.
+
+# Tailscale: Hagezi's doh-vpn-proxy-bypass list contains ||tailscale.com^, which
+# blocks the control plane (login/controlplane/log), DERP relays and package
+# hosts for every client (2026-12-20). Tailscale is how this network is managed.
+||tailscale.com^
