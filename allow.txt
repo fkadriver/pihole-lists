@@ -15,6 +15,10 @@ controlplane.tailscale.com
 log.tailscale.com
 api.tailscale.com
 pkgs.tailscale.com
+# Admin console (found blocked 2026-12-21, forced a switch to the T-Mobile Wi-Fi to approve routes)
+console.tailscale.com
+wwwv2.tailscale.com
+derp1.tailscale.com
 derp10b.tailscale.com
 derp10c.tailscale.com
 derp10d.tailscale.com
